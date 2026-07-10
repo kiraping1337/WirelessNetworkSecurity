@@ -1,0 +1,44 @@
+```gitignore
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# PyCharm
+*.iml
+workspace.xml
+
+# Logs
+*.log
+
+# Database
+*.sqlite3
+*.db
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+```
